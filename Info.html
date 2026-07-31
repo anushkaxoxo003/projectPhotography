@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="styleC.css">
+</head>
+<style>
+    body{
+background: rgb(72, 0, 0);
+}
+ 
+.content{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:40px;
+    padding:40px;
+}
+
+.section{
+    width:40%;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.a-section{
+    background:rgba(35,0,0,0.9);
+    border-radius:12px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.map{
+    width:45%;
+}
+
+.map iframe{
+    width:100%;
+    height:420px;
+    border-radius:12px;
+}
+
+.navbar{
+    width:100%;
+    height:70px;
+    background:rgba(35,0,0,0.9);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    box-sizing:border-box;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(8px);
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:35px;
+    margin:0;
+    padding:0;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:500;
+    transition:.3s;
+    padding:8px 15px;
+    border-radius:8px;
+}
+
+.nav-links a:hover{
+    background:#ff9ecb;
+    color:#520000;
+}
+
+h1{
+    color: #fff;
+    text-align: center; 
+    text-shadow: 2px 2px 4px #ff0000;
+    justify-content: center;
+    width: 510px;
+     width: fit-content;
+    margin: 0 auto;
+}
+ 
+p{
+    color: #fff;
+    text-align: center; 
+    text-shadow: 2px 2px 4px #4b001d;
+    justify-content: center;
+    width: 510px;
+    width: fit-content;
+    font-size: 20px;
+} 
+
+a{
+    color: #ff9ecb;
+    font-size: 40px;
+}
+
+h4{
+    color: #fff;
+    text-align: left;
+    font-size: 20px;
+} 
+
+.form-heading{
+    text-align: center;
+    color: #ff9ecb;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 30px;
+    font-size: 61px;
+}
+
+.contact-form{
+    width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    color: #ff9ecb;
+    background-color: #520000;
+    border: 2px solid #ff9ecb;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.contact-form textarea{
+    resize: none;
+    height: 150px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+    color: #ffc4dc;
+}
+
+.contact-form button{
+    padding: 15px;
+    font-size: 18px;
+    background: #ff9ecb;
+    color: #520000;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover{
+    background: #fffcd9;
+    transform: scale(1.03);
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+.payment-heading{
+    text-align:center;
+    color:#ff9ecb;
+    margin:30px 0 20px;
+    font-family:"Playfair Display", serif;
+}
+
+.payment-box{
+    width:500px;
+    margin:0 auto 30px;
+    background:#290000;
+    padding:20px;
+    border-radius:10px;
+}
+
+.payment-box label{
+    display:block;
+    color:#fff;
+    padding:12px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.payment-box input{
+    margin-right:10px;
+}
+
+#paymentSection{
+    width:400px;
+    margin:40px auto;
+    text-align:center;
+    background: #520000;
+    color:white;
+    padding:30px;
+    border-radius:15px;
+}
+
+#payBtn{
+    margin-top:20px;
+    padding:12px 30px;
+    background:#ff9ecb;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+</style>
+<body>
+    
+    <nav class="navbar">
+    <div class="logo">Photography World</div>
+
+    <ul class="nav-links">
+       <li><a href="photographyworld.html" class="active">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="Info.html">Info</a></li>
+    </ul>
+</nav>
+<br>
+<hr>
+<br>
+<h1>   
+Contact Us
+</h1>
+<br>
+<br>
+<br>
+<br>
+
+<div class="content">
+    <div class="section">
+        <div class="a-section">
+<p>
+📞 
+<br>
+<br>
++91 91660 32286 (Whatsapp)
+</p> 
+        </div>
+        <div class="a-section">
+<p>
+🕒 
+<br>
+<br>
+ Mon - Sat : 10:00 AM - 7:00 PM
+</p> 
+        </div>
+        <div class="a-section">
+<p>
+📧 
+<br>
+<br>
+photographyworld@gmail.com
+</p> 
+        </div> 
+         <div class="a-section">
+<p>
+📍
+<br>
+<br>
+Jaipur, Rajasthan
+</p> 
+        </div> 
+    </div>
+
+    <div class="map">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=YOUR_GOOGLE_MAP_LINK"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+</div> 
+<br>
+<br>
+<br>
+<a>1. Wedding Photography </a>
+<h4>
+    ∘ Bride & Groom
+    <br>
+    ∘ Haldi Ceremony
+    <br>
+    ∘ Mehendi
+    <br>
+    ∘ Sangeet
+    <br>
+    ∘ Reception
+    <br>
+</h4>
+<br>
+<br>
+<a>2. Pre-Wedding Shoots</a>
+<h4>
+    ∘ Sunset photos
+    <br>
+    ∘ Garden shoots
+    <br>
+    ∘ Traditional outfits
+    <br>
+    ∘ Casual couple shoots
+    <br>
+</h4>
+<br>
+<br>
+<a>3. Portrait Photography</a>
+<h4>
+    ∘ Solo portraits
+    <br>
+    ∘ Family portraits
+    <br>
+    ∘ Kids photography
+    <br>
+    ∘ Fashion portraits
+    <br>
+</h4>
+<br>
+<br>
+<a>4. Event Photography</a>
+<h4>
+    ∘ Birthday parties
+    <br>
+    ∘ Baby showers
+    <br>
+    ∘ Corporate events
+    <br>
+    ∘ Festivals
+    <br>
+</h4>
+<hr>
+<br>
+<br>
+<h1>
+    About Us
+</h1> 
+
+<p>Every moment has a story—and we're here to tell yours.
+
+At Photography World, photography is more than a profession; it's our passion, our art, and our way of preserving life's most meaningful moments. We believe that the most beautiful photographs are not just seen—they are felt. Every smile, every glance, every celebration, and every emotion deserves to be captured with authenticity and creativity.
+
+Our team is dedicated to transforming ordinary moments into extraordinary memories through a perfect blend of artistic vision, technical expertise, and attention to detail. Whether it's a romantic wedding, an intimate pre-wedding shoot, a joyful birthday celebration, a family portrait, or a professional event, we create images that reflect your unique story and timeless emotions.
+
+Using state-of-the-art equipment, innovative techniques, and meticulous editing, we ensure every photograph is crafted to perfection. From the first click of the camera to the final edited image, our commitment is to deliver photographs that exceed expectations and become treasured keepsakes for generations.
+
+At Photography World, we don't simply capture photographs—we capture emotions, preserve memories, and create timeless masterpieces that allow you to relive your most precious moments again and again.
+
+Because MEMORIES FADE, but beautifully captured MOMENTS LAST FOREVER. ✨📸</p>
+
+<hr>
+<br>
+<br>
+<h1>
+    Behind The Scenes
+</h1> 
+<p>
+    Every breathtaking photograph begins long before the shutter clicks. At Photography World, our behind-the-scenes process is where creativity, planning, and passion come together to create unforgettable memories.
+
+From scouting the perfect location and selecting the best lighting to guiding natural poses and capturing candid emotions, every detail is thoughtfully planned. Our team works tirelessly to ensure you feel comfortable, confident, and free to enjoy your special moments while we preserve them beautifully.
+
+Using professional cameras, lenses, lighting equipment, and advanced editing techniques, we transform every frame into a timeless work of art. Behind every stunning image is a dedicated team committed to delivering excellence from start to finish.
+
+Take a look behind the lens and discover the passion, creativity, and hard work that bring every unforgettable moment to life. ✨📸</p>
+
+
+<h2 class="form-heading" id="booking">Send Us a Message</h2>
+
+<form class="contact-form" action="success.html">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="tel" placeholder="Phone Number">
+    <input type="date">
+    <select>
+        <option>Select Service</option>
+        <option>Wedding Photography</option>
+        <option>Pre-Wedding</option>
+        <option>Portrait</option>
+        <option>Event</option>
+    </select>
+    <textarea placeholder="Your Message"></textarea> 
+
+    <h2 class="payment-heading">Payment Method</h2>
+
+<div class="payment-box">
+
+    <label>
+        <input type="radio" name="payment" required>
+        💳 Credit / Debit Card
+    </label>
+
+    <label>
+        <input type="radio" name="payment">
+        📱 UPI (Google Pay / PhonePe / Paytm)
+    </label>
+
+    <label>
+        <input type="radio" name="payment">
+        🏦 Net Banking
+    </label>
+
+    <label>
+        <input type="radio" name="payment">
+        💵 Cash on Shoot Day
+    </label>
+
+</div>
+
+    <button type="submit" onclick="openBooking()">Book Your Session</button>
+
+    <div id="paymentSection" style="display:none;">
+
+    <h2>Payment Details</h2>
+
+    <p>Total Amount: <b>$720</b></p>
+
+    <button id="payBtn">Pay Now</button>
+
+</div>
+
+</form>
+
+<script>
+const form = document.querySelector(".contact-form");
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const payment = document.querySelector('input[name="payment"]:checked');
+
+    if(!payment){
+        alert("Please select a payment method.");
+        return;
+    }
+
+    document.getElementById("paymentSection").style.display="block";
+
+    document.getElementById("paymentSection")
+    .scrollIntoView({
+        behavior:"smooth"
+    });
+
+});
+
+document.getElementById("payBtn").addEventListener("click",function(){
+
+    window.location.href="success.html";
+
+});
+</script>
+
+</body>
+</html>

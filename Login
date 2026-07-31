@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotographyLogin</title> 
+    <style>
+        body{
+    font-family: 'Arial', sans-serif;
+    margin-top: 50px;
+     background-repeat: no-repeat;
+    background-size: cover;
+} 
+
+.bg{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:url("collage.jpeg") center/cover no-repeat;
+    filter:blur(8px);
+    transform:scale(1.1);
+    z-index:-2;
+}
+
+.bg::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.35);
+}
+
+.login-card label{
+    display: block;
+    color: #000000;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+
+}
+
+.login-card{ 
+    display: flex;
+    background: rgba(88, 0, 0, 0.7);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 550px; 
+    flex-direction: column;
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border:1px solid rgba(255,255,255,0.3);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.35);
+}
+
+.login-card h1{
+    color: #330000;
+    text-align: center;
+    justify-content: center;
+    width: 510px;
+}
+
+.input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    border: none;
+}
+
+.remember{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: left;
+  
+
+} 
+
+.forgotpwd a{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: left;
+    color: #fff; 
+}
+
+.input input{
+    width:100%;
+    background:transparent;
+    border:none;
+    outline:none;
+    border-bottom:2px solid white;
+    color:white;
+    font-size:16px;
+    padding:12px 35px 10px 5px;
+    box-sizing:border-box
+}
+
+.input input::placeholder{
+    color:white;
+}
+
+.input i{
+    position:absolute;
+    right:90px;
+    top:50%;
+    transform:translateY(-50%);
+    color:white;
+}
+
+.remember{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    font-size:14px;
+}
+
+.remember a{
+    color:white;
+    text-decoration:none;
+}
+
+.remember a:hover{
+    text-decoration:underline;
+}
+
+button{
+    width:100%;
+    height:45px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#333;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#ececec;
+}
+
+.login-card p{
+    text-align:center;
+    margin-top:20px;
+}
+
+.login-card p a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.login-card p a:hover{
+    text-decoration:underline;
+}
+    </style>
+</head>
+<body>  
+      <div class="bg"></div>
+      
+            <div class="login-card">
+    <h1>Login Form</h1> 
+   <form action="photographyworld.html">
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+            <div class="input">
+        <label for="username">Username:</label> 
+        <br>
+        <input type="text" id="username" name="username" required> 
+        <br>
+        <br>
+        <br>
+        <label for="password">Password:</label> <br>
+        <input type="password" id="password" name="password" required>
+        <br>
+        <br>
+        <br>
+        <br>
+        <button type="submit">Login</button>
+    </form> 
+            </div> 
+
+<div class="remember">
+        <label>
+            <input type="checkbox"> Remember Me
+        </label>  
+    
+</div>
+<div  class="forgotpwd">
+        <a href="#">Forgot Password?</a>
+    </div>
+
+                </div>
+</body>
+</html>

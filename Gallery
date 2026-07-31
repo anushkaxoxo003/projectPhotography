@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleG.css">
+    <title>Gallery</title>
+</head>
+<style>
+body{
+background: rgb(72, 0, 0);
+}
+
+.navbar{
+    width:100%;
+    height:70px;
+    background:rgba(35,0,0,0.9);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    box-sizing:border-box;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(8px);
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:35px;
+    margin:0;
+    padding:0;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:500;
+    transition:.3s;
+    padding:8px 15px;
+    border-radius:8px;
+}
+
+.nav-links a:hover{
+    background:#ff9ecb;
+    color:#520000;
+}
+ 
+.shift{
+   width:100%;
+    height:600px;
+    margin:auto;
+    overflow:hidden;
+    border-radius:10px;
+  }
+
+.slides{
+    display:flex;
+    transition:0.8s ease;
+}
+
+.slides img{
+     width:700px;
+    height:600px;
+    object-fit:cover;
+    flex-shrink:0;
+}
+
+.slides img:hover{
+    transform:scale(1.05);
+}
+
+p{
+    font-weight: bold;
+    text-align: center;
+    color: #fffcd9;
+     font-size: 1.9rem;
+} 
+
+
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 30px;
+    background-color: #520000; 
+        position: relative;
+    justify-content: center;
+    padding: 140px 40px 50px;
+    overflow: visible;
+   
+}
+
+.card {
+    width:320px;
+    background: linear-gradient(to bottom, #340000, #580000) ;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px #ff9a9a;
+    transition:0.3s; 
+    display: flex;
+    justify-content:space-evenly;
+    align-items:flex-start;
+    flex-wrap:wrap; 
+     flex-direction: row;
+} 
+
+.card:hover {
+     transform:translateY(-8px);
+} 
+
+
+.slider{
+    display:flex;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    scrollbar-width:none; 
+     flex-direction: row;
+}
+
+.slider::-webkit-scrollbar{
+    display:none;
+}
+
+.slider img{
+    width:320px;
+    height:370px;
+    justify-items: center;
+    scroll-snap-align:start;
+}
+
+.content {
+    padding: 14px;
+} 
+
+
+.content a{
+    color: darkgreen;
+}
+
+.content h2{
+    color: #ff74b3; 
+   text-align: center;
+}
+
+h1{
+    color: #fff;
+    text-align: center; 
+    text-shadow: 2px 2px 4px #ff0000;
+    justify-content: center;
+    width: 510px;
+     width: fit-content;
+    margin: 0 auto;
+} 
+
+button.book-btn {
+    background-color: #570000;
+    color: #ff9ecb;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+ 
+button.book-btn:hover {
+    background-color: #ff9ecb;
+    color: #570000;
+} 
+
+.date-input {
+    display: none;
+    margin-top: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #570000;
+    color: #ff9ecb;
+} 
+
+.book-btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#ff9ecb;
+    color:#520000;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.footer{
+    background-image: url("download__20_-removebg-preview.png");
+    background-repeat: no-repeat;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+}
+
+.footer::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(43, 0, 0, 0.75);
+}
+
+.footer-container, .footer hr, .copyright{
+    position: relative;
+    z-index: 1;
+}
+
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.footer-box h2,
+.footer-box h3{
+    text-align: center;
+    width: 100%;
+}
+
+.footer-box{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-box h2{
+    color:#ff9ecb;
+    font-family:"Playfair Display", serif;
+    margin-bottom:18px;
+}
+
+.footer-box h3{
+    color:#fffcd9;
+    font-family:"Playfair Display", serif;
+    margin-bottom:18px;
+    text-align: center;
+}
+
+.footer-box p{
+    color:#d6d6d6;
+    line-height:1.8;
+    font-size:15px;
+}
+
+.footer-box ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+    text-align: center;
+}
+
+.footer-box ul li{
+    margin:12px 0;
+}
+
+.footer-box ul li a{
+    text-decoration:none;
+    color:#d6d6d6;
+    transition:.3s;
+}
+
+.footer-box ul li a:hover{
+    color:#ff9ecb;
+    padding-left:8px;
+}
+
+.social{
+    margin-top:20px;
+    display:flex;
+    gap:12px;
+}
+
+.social a{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#ff9ecb;
+    color:#520000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:20px;
+    transition:.3s;
+}
+
+.social a:hover{
+    background:white;
+    transform:translateY(-5px);
+}
+
+.footer hr{
+    margin:40px 0 20px;
+    border:none;
+    border-top:1px solid #6b3a3a;
+}
+
+.copyright{
+    text-align:center;
+    color:#d6d6d6;
+    font-size:15px;
+}
+
+</style>
+<body>
+      <nav class="navbar">
+    <div class="logo">Photography World</div>
+
+    <ul class="nav-links">
+       <li><a href="photographyworld.html" class="active">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="Info.html">Info</a></li>
+    </ul>
+</nav>
+<br>
+<hr>
+<br>
+<h1>   
+WELCOME TO GALLERY
+</h1>
+<br>
+    <div class="shift">
+   <div class="slides">
+    <img src="31 Beautiful Garden Party Ideas to Impress Your Guests in 2024.webp" alt="Photography 1">
+    <img src="✨ Your dream celebration starts here__Elegant….jpeg" alt="Photography 2">
+    <img src="4 photo.webp" alt="Photography 3">
+    <img src="Next day sneak peek of love  Golden sunsets….webp" alt="Photography 4">
+    <img src="11188699075483207.jpeg" alt="Photography 5">
+    <img src="digital camera photos.jpeg" alt="Photography 6">
+    <img src="growing and glowing.jpeg" alt="Photography 7">
+    <img src="la flora.jpeg" alt="Photography 8"> 
+    <img src="33847434696483491.jpeg" alt="Photography 9">
+    <img src="146648531603546028.jpeg" alt="Photography 10">     
+ </div>
+    </div> 
+     <script src="script.js"></script> 
+<br>
+
+    <p>---------------------- Package ----------------------</p>
+
+
+ <div class="card-container"> 
+        <div class="card"> 
+       <div class="slider">
+    <img src="Haldi 🌙🥭🛺.jpeg" alt="Image1"> 
+    <img src="desi wedding, punjabi wedding, mehndi ceremony….jpeg" alt="Image2">
+    <img src="A starry-night & a grand sangeet it was!! The beautiful @natashapuri & Rahul vely families_.jpeg" alt="Image3">
+    <img src="Indian wedding aesthetics.jpeg" alt="Image4">
+    <img src="Royal Wedding Entrance Pose ❤️✨ _ Luxury Indian Bride & Groom Staircase Photography Inspiration.jpeg" alt="Image5">
+        </div>
+    
+    <div class="content">
+        <h2> Wedding Photographs
+  <br> 
+    ♡
+        </h2>
+<h4>
+    Whole wedding day picturing package 
+</h4>
+        <a>
+       $1125
+        </a>  
+        <br>
+        <br>
+            <a href="Info.html#booking">
+            <button class="book-btn">
+    Book Now
+</button> 
+        </a>
+
+    </div> 
+</div>   
+
+<div class="card"> 
+       <div class="slider">
+    <img src="530017449917073876.jpeg" alt="Image1">
+    <img src="Pre-Wedding.jpeg" alt="Image2" >
+    <img src="pre-wedding1.jpeg" alt="Image3">
+    <img src="pre-wedding2.jpeg" alt="Image4">
+        </div>
+    
+    <div class="content">
+        <h2> Pre-Wedding
+             <br>
+       ♡
+        </h2>
+<h4>
+    Pre-Wedding session package (6-7 hours)
+</h4>
+        <a>
+            $1300
+        </a> 
+
+         <br>
+        <br>
+        <a href="Info.html#booking">
+            <button class="book-btn">
+    Book Now
+</button> 
+        </a>
+    </div> 
+</div>  
+
+<div class="card"> 
+       <div class="slider">
+    <img src="GILLIE IS 1!!   I got to take photos of this….jpeg" alt="Image1">
+    <img src="Baby shower 🎀🍼🫶🏻.jpeg" alt="Image2" >
+    <img src="Corporate Events Services.jpeg" alt="Image3">
+        </div>
+    
+    <div class="content">
+        <h2> Event Photography
+             <br>
+       ♡
+        </h2>
+<h4>
+    Event photography package (3-4 hours)
+</h4>
+        <a>
+            $1050
+        </a> 
+
+         <br>
+        <br>
+ <a href="Info.html#booking">
+            <button class="book-btn">
+    Book Now
+</button> 
+        </a>
+    </div> 
+</div> 
+
+<div class="card"> 
+       <div class="slider">
+    <img src="1688918607082035.jpeg" alt="Image1">
+    <img src="I don’t share too many senior sessions on my feed….jpeg" alt="Image2" >
+    <img src="dog&family.jpeg" alt="Image3">
+    <img src="the Cronin family beautifully captured by JLP team….jpeg" alt="Image4">
+        </div>
+    
+    <div class="content">
+        <h2> Portraits
+             <br>
+       ♡
+        </h2>
+<h4>
+    Portrait photography package (2-3 hours)
+</h4>
+        <a>
+            $1340
+        </a> 
+
+         <br>
+        <br>
+        <a href="Info.html#booking">
+            <button class="book-btn">
+    Book Now
+</button> 
+        </a>
+
+    </div> 
+</div>  
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>Photography World</h2>
+            <p>
+                Capturing life's most beautiful moments with creativity,
+                passion and timeless memories.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="photographyworld.html">🏠 Home</a></li>
+                <li><a href="about.html">📖 About</a></li>
+                <li><a href="gallery.html">🖼 Gallery</a></li>
+                <li><a href="Info.html">📞 Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Our Services</h3>
+             <ul>
+                <li>💍 Wedding Photography</li>
+                <li>❤️ Pre-Wedding Shoot</li>
+                <li>👨‍👩‍👧 Portrait Photography</li>
+                <li>🎉 Event Photography</li>
+                <li>🌿 Nature Photography</li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+             <p>📍 Jaipur, Rajasthan</p>
+            <p>📞 +91 91660 32286</p>
+            <p>📧 photographyworld@gmail.com</p>
+
+            <div class="social">
+
+                <a href="#">📷</a>
+                <a href="#">📘</a>
+                <a href="#">▶</a>
+                <a href="#">📌</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="copyright">
+        © 2026 Photography World | All Rights Reserved
+    </div>
+<br>
+<br>
+<br>
+<br>
+</footer>
+
+</body>
+
+<script>
+    const slides = document.querySelector(".slides");
+const images = document.querySelectorAll(".slides img");
+
+let index = 0;
+
+function autoSlide() {
+    index++;
+
+    if (index >= images.length) {
+        index = 0;
+    }
+
+    slides.style.transform = `translateX(-${index * 700}px)`;
+}
+
+setInterval(autoSlide, 3000); 
+</script>
+</html>
